@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lethx Sound — Admin</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="fx" data-page-admin>
+<div class="noise" aria-hidden="true"></div>
+
+<div class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <div class="logo"><img src="assets/logo.png" alt="Lethx Sound logo"></div>
+      <div class="title"><b style="font-family:Orbitron,system-ui">Lethx Sound</b><span>Admin</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Inicio</a>
+      <a href="store.html" data-i18n="nav.store">Tienda</a>
+      <a class="active" href="admin.html">Admin</a>
+    </div>
+    <div class="lang-switch">
+      <button class="lang-btn" type="button" data-lang-btn="es" data-i18n="lang.es">ES</button>
+      <button class="lang-btn" type="button" data-lang-btn="en" data-i18n="lang.en">EN</button>
+    </div>
+  </div>
+</div>
+
+<div style="position:relative; z-index:2">
+  <div class="container hero">
+    <div class="card">
+      <div class="pad">
+        <div class="meta">Admin panel</div>
+        <h1 style="font-size:44px; font-family:Orbitron,system-ui; letter-spacing:.08em" data-i18n="admin.title">ADMIN PANEL</h1>
+        <p>Login local. <span data-i18n="admin.lead">Acceso con Supabase Auth (email + contraseña).</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="container">
+      <div class="card" style="margin-top:0">
+        <div class="pad">
+          <div data-login-wrap>
+            <form data-admin-login class="formgrid" style="grid-template-columns: 1fr 1fr; align-items:end">
+              <div>
+                <label class="meta">Username</label>
+                <input class="input mono" name="username" placeholder="admin@lethxsound.com" required>
+              </div>
+              <div>
+                <label class="meta">Password</label>
+                <input class="input mono" name="password" type="password" placeholder="••••••••" required>
+              </div>
+              <div style="grid-column:1/-1; display:flex; gap:10px; flex-wrap:wrap">
+                <button class="pill primary" type="submit">LOGIN</button>
+                <a class="pill ghost" href="store.html">Volver a tienda</a>
+              </div>
+            </form>
+          </div>
+
+          <div data-admin-wrap style="display:none">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap">
+              <div>
+                <div class="meta">Pedidos</div>
+                <h2 style="margin-top:8px">PEDIDOS DE TIENDA</h2>
+              </div>
+              <div style="display:flex; gap:10px; flex-wrap:wrap">
+                <button class="pill ghost" type="button" data-export-csv>Export CSV</button>
+                <button class="pill" type="button" data-admin-logout>LOGOUT</button>
+              </div>
+            </div>
+
+            <div class="hr"></div>
+
+            <div data-orders-empty class="note">No hay pedidos en este navegador todavía.</div>
+
+            <div style="overflow:auto">
+              <table class="table" style="min-width:980px">
+                <thead>
+                  <tr>
+                    <th>Fecha</th>
+                    <th>Producto</th>
+                    <th>Cant.</th>
+                    <th>Nombre</th>
+                    <th>Email</th>
+                    <th>Teléfono</th>
+                    <th>Estado</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody data-orders-body></tbody>
+              </table>
+            </div>
+
+            <div class="note" style="margin-top:12px">
+              ⚠️ Esta versión guarda pedidos en <b>localStorage</b> del navegador. Para administración real multi-dispositivo, hace falta backend (DB).
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="supabase-client.js"></script>
+<script src="i18n.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>

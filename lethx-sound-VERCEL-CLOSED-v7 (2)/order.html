@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lethx Sound — Estado de pedido</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="fx">
+<div class="noise" aria-hidden="true"></div>
+
+<div class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <div class="logo"><img src="assets/logo.png" alt="Lethx Sound logo"></div>
+      <div class="title"><b style="font-family:Orbitron,system-ui">Lethx Sound</b><span>Orders</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Inicio</a>
+      <a href="store.html" data-i18n="nav.store">Tienda</a>
+      <a class="active" href="order.html" data-i18n="nav.orders">Pedidos</a>
+    </div>
+    <div class="lang-switch">
+      <button class="lang-btn" type="button" data-lang-btn="es" data-i18n="lang.es">ES</button>
+      <button class="lang-btn" type="button" data-lang-btn="en" data-i18n="lang.en">EN</button>
+    </div>
+  </div>
+</div>
+
+<div style="position:relative; z-index:2">
+  <div class="container hero">
+    <div class="card">
+      <div class="pad">
+        <div class="meta">Order status</div>
+        <h1 style="font-size:44px; font-family:Orbitron,system-ui; letter-spacing:.08em">ESTADO DE PEDIDO</h1>
+        <p>Introduce tu <b>código</b> y el <b>email</b> usado en el preorder.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="container">
+      <div class="card">
+        <div class="pad">
+          <form data-order-lookup class="formgrid" style="grid-template-columns:1fr 1fr; align-items:end">
+            <div>
+              <label class="meta">Código</label>
+              <input class="input mono" name="code" placeholder="LTX-XXXXXX" required>
+            </div>
+            <div>
+              <label class="meta">Email</label>
+              <input class="input" type="email" name="email" placeholder="tu@email.com" required>
+            </div>
+            <div style="grid-column:1/-1; display:flex; gap:10px; flex-wrap:wrap">
+              <button class="pill primary" type="submit">Consultar</button>
+              <a class="pill ghost" href="store.html">Volver a tienda</a>
+            </div>
+          </form>
+
+          <div class="hr"></div>
+
+          <div data-order-error class="note" style="display:none; color:rgba(255,120,120,.92)"></div>
+          <div data-order-result style="display:none"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="supabase-client.js"></script>
+<script src="i18n.js"></script>
+<script src="order.js"></script>
+</body>
+</html>

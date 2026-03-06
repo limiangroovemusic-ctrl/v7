@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lethx Sound — DJs invitados</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fx">
+<div class="noise" aria-hidden="true"></div>
+
+<div class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <div class="logo"><img src="assets/logo.png" alt="Lethx Sound logo"></div>
+      <div class="title"><b>Lethx Sound</b><span>Underground</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Inicio</a>
+      <a href="artists.html" data-i18n="nav.members">Miembros</a>
+      <a class="active" href="collaborators.html" data-i18n="nav.collabs">Invitados</a>
+      <a href="label.html" data-i18n="nav.label">Label</a>
+      <a href="store.html" data-i18n="nav.store">Tienda</a>
+      <a href="order.html" data-i18n="nav.orders">Pedidos</a>
+    </div>
+    <div class="lang-switch">
+      <button class="lang-btn" type="button" data-lang-btn="es" data-i18n="lang.es">ES</button>
+      <button class="lang-btn" type="button" data-lang-btn="en" data-i18n="lang.en">EN</button>
+    </div>
+  </div>
+</div>
+
+<div style="position:relative; z-index:2">
+  <div class="section">
+    <div class="container">
+      <div class="card">
+        <div class="pad">
+          <div class="meta" data-i18n="collabs.meta">Colaboradores</div>
+          <h1 style="font-size:44px" data-i18n="collabs.title">DJ INVITADOS</h1>
+          <p data-i18n="collabs.lead">Artistas invitados y colaboradores habituales en fechas del colectivo.</p>
+          <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap; align-items:center">
+            <input data-search data-i18n-placeholder="artists.searchPlaceholder" placeholder="Buscar…" style="width:min(520px,100%); padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.10); background:rgba(0,0,0,.35); color:var(--text); outline:none">
+            <a class="pill ghost" href="artists.html" data-i18n="nav.members">Miembros</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:14px">
+
+        <div class="card" data-artist-card data-hay="Mou DJ · Galicia Remember · House · Techno">
+          <div class="pad">
+            <img src="assets/collabs/mou.jpg" alt="Mou" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · Galicia</div>
+            <h2 style="margin-top:8px">Mou</h2>
+            <div class="meta" style="margin-top:10px">Remember · House · Techno</div>
+            <p style="margin-top:8px" data-i18n="mou.bio">DJ gallego con larga trayectoria en cabina y cultura de club; vinculado a la escena remember/club y a la noche gallega.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="Lou D DJ · Club Techno · Energy · Club">
+          <div class="pad">
+            <img src="assets/collabs/lou-d.jpg" alt="Lou D" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · Club</div>
+            <h2 style="margin-top:8px">Lou D</h2>
+            <div class="meta" style="margin-top:10px">Techno · Energy · Club</div>
+            <p style="margin-top:8px" data-i18n="lou-d.bio">DJ invitado/a asociado/a a la órbita de eventos del colectivo, con enfoque de club y energía directa a pista.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="Kimera DJ · Vigo/Club Techno · Industrial · Hard groove">
+          <div class="pad">
+            <img src="assets/collabs/kimera.jpg" alt="Kimera" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · Vigo/Club</div>
+            <h2 style="margin-top:8px">Kimera</h2>
+            <div class="meta" style="margin-top:10px">Techno · Industrial · Hard groove</div>
+            <p style="margin-top:8px" data-i18n="kimera.bio">DJ vinculada a la escena underground con enfoque techno/industrial y presencia en lineups de club.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="Kamitek DJ · Pontevedra Techno · Groove · Bass-driven">
+          <div class="pad">
+            <img src="assets/collabs/kamitek.jpg" alt="Kamitek" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · Pontevedra</div>
+            <h2 style="margin-top:8px">Kamitek</h2>
+            <div class="meta" style="margin-top:10px">Techno · Groove · Bass-driven</div>
+            <p style="margin-top:8px" data-i18n="kamitek.bio">Martín Camiña, alias Kämitek, es un DJ gallego con raíces en la batería y una propuesta de techno/groove muy orientada al bajo y la pista.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="Manu TRC DJ · Galicia Techno · Deep · Groove">
+          <div class="pad">
+            <img src="assets/collabs/manu-trc.jpg" alt="Manu TRC" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · Galicia</div>
+            <h2 style="margin-top:8px">Manu TRC</h2>
+            <div class="meta" style="margin-top:10px">Techno · Deep · Groove</div>
+            <p style="margin-top:8px" data-i18n="manu-trc.bio">DJ nacido en Suiza y criado en Galicia; su recorrido arranca en 2005 y mezcla sets híbridos de techno deep y groove.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="Cristian Penelas DJ / Producer · Galicia Electronic · Club · Experience">
+          <div class="pad">
+            <img src="assets/collabs/cristian-penelas.jpg" alt="Cristian Penelas" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ / Producer · Galicia</div>
+            <h2 style="margin-top:8px">Cristian Penelas</h2>
+            <div class="meta" style="margin-top:10px">Electronic · Club · Experience</div>
+            <p style="margin-top:8px" data-i18n="cristian-penelas.bio">DJ y artista multidisciplinar con más de dos décadas de trayectoria en la música electrónica y fuerte presencia en la escena gallega.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="Paula Bañobre DJ · Galicia Club · Selector · Underground">
+          <div class="pad">
+            <img src="assets/collabs/paula-banobre.jpg" alt="Paula Bañobre" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · Galicia</div>
+            <h2 style="margin-top:8px">Paula Bañobre</h2>
+            <div class="meta" style="margin-top:10px">Club · Selector · Underground</div>
+            <p style="margin-top:8px" data-i18n="paula-banobre.bio">DJ invitada vinculada a carteles y sesiones de la escena local; perfil de club con sensibilidad underground.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="Irene Castro DJ · Galicia Old school · Electronic · Groove">
+          <div class="pad">
+            <img src="assets/collabs/irene-castro.jpg" alt="Irene Castro" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · Galicia</div>
+            <h2 style="margin-top:8px">Irene Castro</h2>
+            <div class="meta" style="margin-top:10px">Old school · Electronic · Groove</div>
+            <p style="margin-top:8px" data-i18n="irene-castro.bio">DJ gallega con una propuesta que fusiona espíritu old school y electrónica actual, habitual en contextos de club y radio local.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="Enzo Ghisu DJ · Cangas do Morrazo Deep house · Club · Galicia">
+          <div class="pad">
+            <img src="assets/collabs/enzo-ghisu.jpg" alt="Enzo Ghisu" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · Cangas do Morrazo</div>
+            <h2 style="margin-top:8px">Enzo Ghisu</h2>
+            <div class="meta" style="margin-top:10px">Deep house · Club · Galicia</div>
+            <p style="margin-top:8px" data-i18n="enzo-ghisu.bio">DJ destacado de la escena sur de Galicia, activo desde hace años en sesiones vinculadas al house y la cultura de club.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="J. Gomez DJ · O Salnés Classic club · House · All-night">
+          <div class="pad">
+            <img src="assets/collabs/j-gomez.jpg" alt="J. Gomez" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · O Salnés</div>
+            <h2 style="margin-top:8px">J. Gomez</h2>
+            <div class="meta" style="margin-top:10px">Classic club · House · All-night</div>
+            <p style="margin-top:8px" data-i18n="j-gomez.bio">DJ con más de 25 años de recorrido y una fuerte conexión con la noche de O Salnés, habitual en salas míticas y sesiones de largo recorrido.</p>
+          </div>
+        </div>
+
+        <div class="card" data-artist-card data-hay="NöWan DJ · Underground Techno · Dark · Club">
+          <div class="pad">
+            <img src="assets/collabs/nowan.jpg" alt="NöWan" style="width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.10); margin-bottom:12px;">
+            <div class="meta">DJ · Underground</div>
+            <h2 style="margin-top:8px">NöWan</h2>
+            <div class="meta" style="margin-top:10px">Techno · Dark · Club</div>
+            <p style="margin-top:8px" data-i18n="nowan.bio">DJ invitado/a asociado/a a la escena underground, con enfoque techno oscuro y de club.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="supabase-client.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

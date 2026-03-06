@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lethx Sound — Tienda</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="fx">
+<div class="noise" aria-hidden="true"></div>
+
+<div class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <div class="logo"><img src="assets/logo.png" alt="Lethx Sound logo"></div>
+      <div class="title"><b style="font-family:Orbitron,system-ui">Lethx Sound</b><span>Underground</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" data-i18n="nav.home">Inicio</a>
+      <a href="artists.html" data-i18n="nav.members">Miembros</a>
+      <a href="collaborators.html" data-i18n="nav.collabs">Invitados</a>
+      <a href="label.html" data-i18n="nav.label">Label</a>
+      <a class="active" href="store.html" data-i18n="nav.store">Tienda</a>
+    </div>
+    <div class="lang-switch">
+      <button class="lang-btn" type="button" data-lang-btn="es" data-i18n="lang.es">ES</button>
+      <button class="lang-btn" type="button" data-lang-btn="en" data-i18n="lang.en">EN</button>
+    </div>
+  </div>
+</div>
+
+<div style="position:relative; z-index:2">
+  <div class="container hero">
+    <div class="card">
+      <div class="pad">
+        <div class="meta">Store</div>
+        <h1 style="font-size:44px; font-family:Orbitron,system-ui; letter-spacing:.08em" data-i18n="store.title">TIENDA</h1>
+        <p><span data-i18n="store.lead">Preorders de merchandising. Al enviar, el pedido se guarda y puede verse en el panel de admin.</span></p>
+        <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+          <a class="pill primary" href="#preorder" data-i18n="store.preorder">Hacer preorder</a>
+          <a class="pill ghost" href="admin.html" data-i18n="store.admin">Admin panel</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+<div class="card" data-tracking-box style="margin-top:14px; display:none">
+  <div class="pad">
+    <div class="meta">Tracking</div>
+    <h2 style="margin-top:8px">Tu código: <span class="mono" data-tracking-code></span></h2>
+    <p style="margin-top:8px">Guárdalo. Puedes consultar el estado del pedido aquí:</p>
+    <div style="margin-top:12px">
+      <a class="pill primary" data-tracking-link href="order.html">Ver estado</a>
+    </div>
+  </div>
+</div>
+
+  <div class="section">
+    <div class="container">
+      <div class="meta">Merch</div>
+      <h2>Artículos</h2>
+      <div class="store-grid" style="margin-top:14px">
+        <div class="prod">
+          <img src="assets/store/hoodie.webp" alt="Hoodie">
+          <div class="pad">
+            <div class="name">LETHX SOUND Hoodie</div>
+            <div class="muted2">Black · Print logo</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px">
+              <div class="price">35€</div>
+              <a class="pill primary" href="#preorder">PREORDER</a>
+            </div>
+          </div>
+        </div>
+        <div class="prod">
+          <img src="assets/store/tshirt.webp" alt="T-Shirt">
+          <div class="pad">
+            <div class="name">LETHX SOUND T‑Shirt</div>
+            <div class="muted2">Black · Print logo</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px">
+              <div class="price">25€</div>
+              <a class="pill primary" href="#preorder">PREORDER</a>
+            </div>
+          </div>
+        </div>
+        <div class="prod">
+          <img src="assets/store/keychain.webp" alt="Keychain">
+          <div class="pad">
+            <div class="name">LTX Keychain</div>
+            <div class="muted2">Metal · Enamel look</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px">
+              <div class="price">8€</div>
+              <a class="pill primary" href="#preorder">PREORDER</a>
+            </div>
+          </div>
+        </div>
+        <div class="prod">
+          <img src="assets/store/vinyl.webp" alt="Vinyl">
+          <div class="pad">
+            <div class="name">LTX001 — VINILO</div>
+            <div class="muted2">12″ · Label release</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px">
+              <div class="price">15€</div>
+              <a class="pill primary" href="#preorder">PREORDER</a>
+            </div>
+          </div>
+        </div>
+        <div class="prod">
+          <img src="assets/store/stickers.webp" alt="Stickers">
+          <div class="pad">
+            <div class="name">Sticker Pack</div>
+            <div class="muted2">10 pcs · Waterproof</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px">
+              <div class="price">5€</div>
+              <a class="pill primary" href="#preorder">PREORDER</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="note" style="margin-top:12px">Nota técnica: esta web es estática. Los pedidos se guardan en el navegador del usuario (localStorage). Para pedidos reales/persistentes te puedo integrar un backend (Supabase/Firebase) o Vercel Functions + DB.</div>
+    </div>
+  </div>
+
+  <div class="section" id="preorder">
+    <div class="container">
+      <div class="meta">Preorder</div>
+      <h2>Formulario</h2>
+      <div class="card" style="margin-top:14px">
+        <div class="pad">
+          <form data-preorder-form>
+            <div class="formgrid">
+              <div>
+                <label class="meta">Producto</label>
+                <select class="input" name="item" required>
+                  <option value="">Selecciona…</option>
+                  <option>Hoodie — 35€</option>
+                  <option>T‑Shirt — 25€</option>
+                  <option>Keychain — 8€</option>
+                  <option>Vinilo LTX001 — 15€</option>
+                  <option>Sticker Pack — 5€</option>
+                </select>
+              </div>
+              <div>
+                <label class="meta">Cantidad</label>
+                <input class="input" type="number" name="qty" min="1" value="1" required>
+              </div>
+              <div>
+                <label class="meta">Talla (si aplica)</label>
+                <select class="input" name="size">
+                  <option value="">—</option>
+                  <option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+                </select>
+              </div>
+              <div>
+                <label class="meta">Nombre</label>
+                <input class="input" type="text" name="name" required>
+              </div>
+              <div>
+                <label class="meta">Email</label>
+                <input class="input" type="email" name="email" required>
+              </div>
+              <div>
+                <label class="meta">Teléfono</label>
+                <input class="input" type="tel" name="phone">
+              </div>
+            </div>
+            <div style="margin-top:10px">
+              <label class="meta">Notas</label>
+              <textarea class="input" name="note" placeholder="Color, envío, etc."></textarea>
+            </div>
+            <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+              <button class="pill primary" type="submit">Enviar preorder</button>
+              <a class="pill ghost" href="admin.html">Ir a Admin</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="supabase-client.js"></script>
+<script src="i18n.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
